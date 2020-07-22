@@ -1,3 +1,4 @@
+```markdown
 ---
 date: 2020-07-12 20:45:02
 layout: post
@@ -124,3 +125,5 @@ For quick updates and reviews like these follow our instagram page -
 <center>
   INSTAGRAM-POST-EMBEEDING
 </center>
+
+```
